@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            color: rgb(239, 230, 230);
+            
+        }
+        body{
+            background-image: url(https://img.freepik.com/free-vector/gradient-abstract-wireframe-background_23-2149009903.jpg?semt=ais_hybrid&w=740&q=80);
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+            
+            
+    }
+        
+        .heading{
+            font-size: 50px;
+            text-align: center;
+        }
+        header{
+            position: sticky;
+            padding: 15px;
+            
+        }
+        h1{
+            font-size: 40px;
+        }
+        h2{
+            font-size: 32px;
+            color: blueviolet;
+            text-shadow: rgb(11, 0, 21) 1px 1px 1px;
+        }
+     nav{
+        display: flex;
+        justify-content:space-between;
+        align-items: center;  
+     }
+     .container{
+        display: flex;
+        gap: 20px;
+        align-items: center;
+       
+     }
+     h1, h2, h3, p{
+        font-family: 'Times New Roman', Times, serif;
+     }
+     a{
+        text-decoration: none;
+        color: rgb(38, 64, 142);
+     }
+    .myproj{
+        
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin: 20px;
+        padding: 20px;
+        border-radius: 10px;
+        background-color: rgba(0, 0, 0, 0.5);
+        color: rgb(239, 230, 230);
+    }
+    .about, .projects, .contact{
+        margin: 20px;
+        padding: 25px;
+        border-radius: 10px;
+        
+    } 
+    .contact{
+       text-align: center;
+       padding: 20px;
+    }
+    span{
+        color: rgb(209, 13, 170);
+    }
+    .name{
+        color: rgb(79, 149, 182);
+    }
+    .myname{
+       font-size: 30px;
+
+    }
+    .heading{
+        font-size: 50px;
+        text-align: center;
+        color: #8357d0;
+    }
+    </style>
+</head>
+<body>
+    <header>
+        
+       
+        <nav id="navigation">
+            <h1 class="heading">Welcome to my Website!!!</h1>
+                <div class="container">
+                    <a href="#about"><span class="name">About Me</span></a>
+                    <a href="#projects"><span class="name">Projects</span></a>
+                    <a href="#contact"><span class="name">Contact</span></a>
+                </div>
+         
+        </nav>
+    </header>
+    <section class="about" id="about">
+        <h2>About Me</h2><br>
+        <h3 class="myname">Hello! I'm <span>Reshmi S</span>, a passionate web developer, UI/UX Designer.</h3>
+    </section>
+    <section id="projects" class="projects">
+        <h2>Projects</h2><br>
+        <p>Here are some of my projects:</p>
+        <div id="myproj" class="myproj">
+            <h3>TODO-LIST</h3>
+            <p>I created a responsive todo-list using HTML, CSS, and JavaScript.
+                Which allows users to add, delete and mark tasks as completed.I integrated my todo-list with calendar using JavaScript.
+            </p>
+            <img src="Todo List.png" height="200px" width="300px">
+        </div>
+        <div class="myproj" id="myproj">
+            <h3>LOGIN PAGE</h3>
+            <P>I Created a User Login form and it validate the username and password. And I designed this login page using HTML,CSS,JavaScript.</P>
+            <img src="Login_page.png" height="200px" width="300px">
+        </div>
+        <div class="myproj" id="myproj">
+            <h3>Calculator</h3>
+            <p>I created a simple calculator using HTML, CSS, and JavaScript.
+                It can perform basic arithmetic operations like addition, subtraction, multiplication, and division.
+            </p>
+            <img src="Calculator.png" height="200px" width="300px">
+        </div>
+    </section>
+    <section id="contact" class="contact">
+        <h2>Contact</h2><br>
+        <p>Feel free to contact me:</p>
+            <p>reshmisankar9256@gmail.com</p>
+            <p>+91 7604901509</p>
+            <p>LinkedIn:<a href="https://www.linkedin.com/in/reshmi-sankar-3aa270340"> <span class="name">Reshmi Sankar</span></a></p>
+    
+    </section>
+    <footer>
+    </section>
+</body>
+</html>

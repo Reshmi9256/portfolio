@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+
+  <style>
+    /* ---------- General Styles ---------- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background-image: url(https://img.freepik.com/premium-vector/geometric-gradient-technology-background_23-2149110132.jpg?semt=ais_hybrid&w=740&q=80);
+      background-repeat: cover;
+      height:100vh;
+      width: 100%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    /* ---------- Login Box ---------- */
+    .login-container {
+      
+      padding: 40px 50px;
+      border-radius: 15px;
+      box-shadow: 0 8px 20px rgba(226, 219, 219, 0.2);
+      width: 350px;
+      text-align: center;
+      transition: 0.3s ease;
+    }
+
+    .login-container:hover {
+      transform: translateY(-5px);
+      
+    }
+
+    .login-container h2 {
+      margin-bottom: 25px;
+      color: #eeeced;
+    }
+
+    /* ---------- Input Fields ---------- */
+    .input-field {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 1px solid #122c72;
+      border-radius: 8px;
+      font-size: 1em;
+      outline: none;
+      transition: 0.2s ease;
+    }
+
+    .input-field:focus {
+      
+      box-shadow: 0 0 5px rgba(41, 30, 201, 0.5);
+    }
+
+    /* ---------- Login Button ---------- */
+    .btn {
+      background-color: #2a0bc6;
+      color: rgb(246, 240, 240);
+      border: none;
+      padding: 12px;
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 15px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: background-color 0.3s;
+    }
+
+    .btn:hover {
+      background-color: #354bb8;
+    }
+
+    /* ---------- Extra Links ---------- */
+    .extra-links {
+      margin-top: 15px;
+      font-size: 0.9em;
+    }
+
+    .extra-links a {
+      color: #2f0be2;
+      text-decoration: none;
+      margin: 0 5px;
+    }
+
+    .extra-links a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-container">
+    <h2>Login</h2>
+    <form>
+      <input type="text" class="input-field" placeholder="Username" required>
+      <input type="password" class="input-field" placeholder="Password" required>
+      <button type="submit" class="btn">Login</button>
+
+      <div class="extra-links">
+        <p><a href="#">Forgot Password?</a> | <a href="#">Sign Up</a></p>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
